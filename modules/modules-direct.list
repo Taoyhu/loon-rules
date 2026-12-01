@@ -1,4 +1,4 @@
-# modules / policy=DIRECT  (97 rules)
+# modules / policy=DIRECT  (101 rules)
 # Source: migrated from lxy-fixed.lcf [Rule] on 2026-11-21
 
 DOMAIN-SUFFIX,douban.com
@@ -150,3 +150,8 @@ DOMAIN-SUFFIX,zuidazy.me
 DOMAIN-SUFFIX,qpic.cn
 #==宝玉聚合（半糖直播）==
 IP-CIDR,103.44.236.131/32,no-resolve
+#==动漫巴士==
+DOMAIN-SUFFIX,dytt-cinema.com
+DOMAIN-SUFFIX,dytt-hot.com
+DOMAIN-SUFFIX,dyttplay1.com
+DOMAIN-SUFFIX,dytt-tvs.com
