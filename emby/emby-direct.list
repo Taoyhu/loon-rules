@@ -1,4 +1,4 @@
-# emby / policy=DIRECT  (35 rules)
+# emby / policy=DIRECT  (36 rules)
 # Source: migrated from lxy-fixed.lcf [Rule] on 2026-11-21
 
 #略略略
@@ -40,6 +40,7 @@ DOMAIN,media.nookreel.com
 #苦瓜
 DOMAIN,emby.5625678.xyz
 #稳健115
+DOMAIN,emby.alitvb.cn
 DOMAIN,cdn.wenjian.de
 DOMAIN,1.cdn.wenjian.de
 DOMAIN,2.cdn.wenjian.de
