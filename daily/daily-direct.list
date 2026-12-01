@@ -1,4 +1,4 @@
-# daily / policy=DIRECT  (82 rules)
+# daily / policy=DIRECT  (106 rules)
 # Source: migrated from lxy-fixed.lcf [Rule] on 2026-11-21
 
 DOMAIN,quanpan.xyz
@@ -103,3 +103,28 @@ DOMAIN-SUFFIX,baidu.com
 DOMAIN-SUFFIX,bdstatic.com
 # 围观
 DOMAIN-SUFFIX,9ddm.com
+# === 央视/央视频直连（2026-12-02 并入，原 ysp-live 一行多条大半不生效；cctv.com/cntv.cn/cctvpic.com 已在上方）===
+DOMAIN-SUFFIX,cctv.cn
+DOMAIN-SUFFIX,citvc.com
+DOMAIN-SUFFIX,yangshipin.cn
+DOMAIN-SUFFIX,cntv.com
+DOMAIN-SUFFIX,qqlive.com
+DOMAIN-SUFFIX,myqcloud.com
+DOMAIN-SUFFIX,gtimg.cn
+DOMAIN-SUFFIX,smtcdns.net
+DOMAIN-SUFFIX,smtcdns.com
+DOMAIN-SUFFIX,tcdnlive.com
+DOMAIN-SUFFIX,alicdn.com
+DOMAIN-SUFFIX,alikunlun.com
+DOMAIN-SUFFIX,wscdns.com
+DOMAIN-SUFFIX,chinanetcenter.com
+DOMAIN-SUFFIX,bdydns.com
+DOMAIN-SUFFIX,ksyungslb.com
+DOMAIN-SUFFIX,ks-cdn.com
+DOMAIN-KEYWORD,liveali
+DOMAIN-KEYWORD,liveten
+DOMAIN-KEYWORD,bklive
+DOMAIN-KEYWORD,livehw
+DOMAIN-KEYWORD,livebd
+DOMAIN-KEYWORD,livews
+DOMAIN-KEYWORD,kunlun

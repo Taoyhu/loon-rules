@@ -1,5 +1,8 @@
-# daily / policy=电报消息  (1 rules)
+# daily / policy=电报消息  (3 rules)
 # Source: migrated from lxy-fixed.lcf [Rule] on 2026-11-21
 
 #Turrit
 DOMAIN-SUFFIX,api.iturrit.com
+#Telegram ASN（原 .lcf 本地防漏规则，2026-12-02 挪入：本地 [Rule] 排在全部远程集之后会被 Global 抢先）
+IP-ASN,62041
+IP-ASN,59930
