@@ -1,4 +1,4 @@
-# daily / policy=DIRECT  (82 rules)
+# daily / policy=DIRECT  (83 rules)
 # Source: migrated from lxy-fixed.lcf [Rule] on 2026-11-21
 
 DOMAIN,quanpan.xyz
@@ -103,3 +103,5 @@ DOMAIN-SUFFIX,baidu.com
 DOMAIN-SUFFIX,bdstatic.com
 # 围观
 DOMAIN-SUFFIX,9ddm.com
+# 宝玉聚合（半糖直播）服务器直连
+IP-CIDR,103.44.236.131/32,no-resolve
