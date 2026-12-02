@@ -1,4 +1,4 @@
-# emby / policy=emby  (33 rules)
+# emby / policy=emby  (34 rules)
 # Source: migrated from lxy-fixed.lcf [Rule] on 2026-11-21
 
 #有趣灵魂
@@ -58,3 +58,5 @@ DOMAIN,yuanshen.help
 DOMAIN,111660.xyz
 DOMAIN,hgemby.qzz.io
 DOMAIN,111848.xyz
+#稳健公益服
+DOMAIN,m.wenjian.de
