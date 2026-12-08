@@ -1,4 +1,4 @@
-# emby / policy=DIRECT  (36 rules)
+# emby / policy=DIRECT  (37 rules)
 # Source: migrated from lxy-fixed.lcf [Rule] on 2026-11-21
 
 #略略略
@@ -15,6 +15,7 @@ DOMAIN,embya.yusen.cyou
 DOMAIN,emby.yusen.cc.cd
 #月饼服
 DOMAIN,emby.my
+DOMAIN-KEYWORD,proxyz
 #一柱擎天
 DOMAIN,emby-cf.suil.dpdns.org
 IP-CIDR,152.70.110.194/32,no-resolve
