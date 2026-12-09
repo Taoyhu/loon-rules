@@ -1,4 +1,4 @@
-# modules / policy=节点选择  (93 rules)
+# modules / policy=节点选择  ( 114 rules )
 # Source: migrated from lxy-fixed.lcf [Rule] on 2026-11-21
 
 DOMAIN,module-host.xtbecdi7690.workers.dev
@@ -124,3 +124,26 @@ DOMAIN-SUFFIX,ulivetv.net
 #==AniCh模块==
 DOMAIN-SUFFIX,sends.eu.org
 DOMAIN-SUFFIX,emmmm.eu.org
+
+#==Kazumi模块==
+DOMAIN-SUFFIX,7sefun.top
+DOMAIN-SUFFIX,agedm.io
+DOMAIN-SUFFIX,wuzhoupai.com
+DOMAIN-SUFFIX,dmbus.cc
+DOMAIN-SUFFIX,hhplayer.com
+DOMAIN-SUFFIX,lmm21.com
+DOMAIN-SUFFIX,lmm85.com
+DOMAIN-SUFFIX,bangumi.nl
+DOMAIN-SUFFIX,sbdl.cc
+DOMAIN-SUFFIX,huazidm.com
+DOMAIN-SUFFIX,mgnacg.com
+DOMAIN-SUFFIX,mknacg.top
+DOMAIN-SUFFIX,moonci.com
+DOMAIN-SUFFIX,mutedm.com
+DOMAIN-SUFFIX,xzhacg.com
+DOMAIN-SUFFIX,kazumi.fyi
+DOMAIN-SUFFIX,gh-proxy.org
+DOMAIN-SUFFIX,ghfast.top
+DOMAIN-SUFFIX,gitcode.com
+DOMAIN,rex-kazumi.taoyhu-3ef.workers.dev
+DOMAIN,rex-bnl-play.taoyhu-3ef.workers.dev
