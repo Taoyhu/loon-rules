@@ -1,4 +1,4 @@
-# modules / policy=节点选择  ( 114 rules )
+# modules / policy=节点选择  ( 113 rules )
 # Source: migrated from lxy-fixed.lcf [Rule] on 2026-11-21
 
 DOMAIN,module-host.xtbecdi7690.workers.dev
@@ -146,4 +146,3 @@ DOMAIN-SUFFIX,gh-proxy.org
 DOMAIN-SUFFIX,ghfast.top
 DOMAIN-SUFFIX,gitcode.com
 DOMAIN,rex-kazumi.taoyhu-3ef.workers.dev
-DOMAIN,rex-bnl-play.taoyhu-3ef.workers.dev
