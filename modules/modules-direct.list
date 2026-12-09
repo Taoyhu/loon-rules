@@ -1,4 +1,4 @@
-# modules / policy=DIRECT  (101 rules)
+# modules / policy=DIRECT  (103 rules)
 # Source: migrated from lxy-fixed.lcf [Rule] on 2026-11-21
 
 DOMAIN-SUFFIX,douban.com
@@ -155,3 +155,6 @@ DOMAIN-SUFFIX,dytt-cinema.com
 DOMAIN-SUFFIX,dytt-hot.com
 DOMAIN-SUFFIX,dyttplay1.com
 DOMAIN-SUFFIX,dytt-tvs.com
+#==Kazumi模块==
+DOMAIN-SUFFIX,mgnacg.com
+DOMAIN-SUFFIX,mknacg.top

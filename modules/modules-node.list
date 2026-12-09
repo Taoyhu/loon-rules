@@ -1,4 +1,4 @@
-# modules / policy=节点选择  ( 113 rules )
+# modules / policy=节点选择  ( 111 rules )
 # Source: migrated from lxy-fixed.lcf [Rule] on 2026-11-21
 
 DOMAIN,module-host.xtbecdi7690.workers.dev
@@ -136,8 +136,6 @@ DOMAIN-SUFFIX,lmm85.com
 DOMAIN-SUFFIX,bangumi.nl
 DOMAIN-SUFFIX,sbdl.cc
 DOMAIN-SUFFIX,huazidm.com
-DOMAIN-SUFFIX,mgnacg.com
-DOMAIN-SUFFIX,mknacg.top
 DOMAIN-SUFFIX,moonci.com
 DOMAIN-SUFFIX,mutedm.com
 DOMAIN-SUFFIX,xzhacg.com
