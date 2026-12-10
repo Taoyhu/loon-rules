@@ -1,4 +1,4 @@
-# modules / policy=节点选择  (106 rules)
+# modules / policy=节点选择  (107 rules)
 # Source: migrated from lxy-fixed.lcf [Rule] on 2026-11-21
 
 DOMAIN,douban-bridge.baran.wang
@@ -79,6 +79,8 @@ DOMAIN-SUFFIX,surrit.com
 #==HQ模块（主站页面经中转 Worker；封面 CDN 同后缀）==
 DOMAIN-SUFFIX,hqporner.com
 DOMAIN-SUFFIX,workers.dev
+#==Eporner模块（主站/API/封面 CDN 同后缀）==
+DOMAIN-SUFFIX,eporner.com
 #==jable模块==
 #剧照/预告片/图片
 #演员头像占位图
