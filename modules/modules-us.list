@@ -1,4 +1,4 @@
-# modules / policy=美国节点  (4 rules)
+# modules / policy=美国节点  (8 rules)
 # Source: migrated from lxy-fixed.lcf [Rule] on 2026-11-21
 
 DOMAIN-SUFFIX,missav.ai
@@ -6,3 +6,8 @@ DOMAIN-SUFFIX,missav.ai
 DOMAIN-SUFFIX,hanime1.me
 DOMAIN-SUFFIX,hembed.com
 DOMAIN-SUFFIX,iili.io
+#==HQporner模块（站点套 Cloudflare 验证，须美国节点；播放签名绑 IP，四域名同出口）==
+DOMAIN-SUFFIX,hqporner.com
+DOMAIN-SUFFIX,flyflv.com
+DOMAIN-SUFFIX,mydaddy.cc
+DOMAIN-SUFFIX,bigcdn.cc
