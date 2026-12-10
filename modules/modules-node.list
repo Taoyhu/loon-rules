@@ -1,7 +1,6 @@
-# modules / policy=节点选择  ( 111 rules )
+# modules / policy=节点选择  (108 rules)
 # Source: migrated from lxy-fixed.lcf [Rule] on 2026-11-21
 
-DOMAIN,module-host.xtbecdi7690.workers.dev
 DOMAIN,douban-bridge.baran.wang
 #==尤物百科==
 DOMAIN,big.zkdmig.com
@@ -34,7 +33,6 @@ IP-CIDR,69.30.245.50/32,no-resolve
 DOMAIN,bztv.tvbus.cc
 DOMAIN,phoneal.qing.mgtv.com
 # 直播電視 封面（2 個域名）
-DOMAIN,images.weserv.nl
 DOMAIN,upload.wikimedia.org
 #==AVDB模块==
 #JavDB核心（禁jp代理）
@@ -76,7 +74,6 @@ DOMAIN-SUFFIX,chigua.com
 #高清封面服务
 #剧照/预告片/图片
 DOMAIN-SUFFIX,javtrailers.com
-DOMAIN-SUFFIX,media.javtrailers.com
 #视频流播放地址
 DOMAIN-SUFFIX,surrit.com
 #==HQ模块==
@@ -88,8 +85,6 @@ DOMAIN-SUFFIX,workers.dev
 #剧照/预告片/图片
 #演员头像占位图
 #==Xhamster模块==
-DOMAIN-SUFFIX,xhamster.com
-DOMAIN-SUFFIX,xhcdn.com
 DOMAIN-KEYWORD,xhamster
 DOMAIN-KEYWORD,xhcdn
 # == 模块规则补充 ==
@@ -140,7 +135,9 @@ DOMAIN-SUFFIX,moonci.com
 DOMAIN-SUFFIX,mutedm.com
 DOMAIN-SUFFIX,xzhacg.com
 DOMAIN-SUFFIX,kazumi.fyi
-DOMAIN-SUFFIX,gh-proxy.org
-DOMAIN-SUFFIX,ghfast.top
-DOMAIN-SUFFIX,gitcode.com
-DOMAIN,rex-kazumi.taoyhu-3ef.workers.dev
+DOMAIN-SUFFIX,92cj.com
+DOMAIN-SUFFIX,xifanacg.com
+DOMAIN-SUFFIX,xfvod.pro
+DOMAIN-SUFFIX,xfmanga.top
+DOMAIN-SUFFIX,playxf.top
+DOMAIN-SUFFIX,moedot.net
