@@ -141,3 +141,6 @@ DOMAIN-SUFFIX,xfvod.pro
 DOMAIN-SUFFIX,xfmanga.top
 DOMAIN-SUFFIX,playxf.top
 DOMAIN-SUFFIX,moedot.net
+#==x豆视频模块（Scrolller 接口/封面/播放）==
+DOMAIN-SUFFIX,scrolller.com
+DOMAIN-SUFFIX,xido.foo
