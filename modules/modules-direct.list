@@ -1,4 +1,4 @@
-# modules / policy=DIRECT  (94 rules)
+# modules / policy=DIRECT  (92 rules)
 # Source: migrated from lxy-fixed.lcf [Rule] on 2026-11-21
 
 DOMAIN-SUFFIX,douban.com
@@ -28,9 +28,6 @@ DOMAIN-SUFFIX,ukids.cn
 #==儿歌点点==
 DOMAIN-SUFFIX,erge.com
 DOMAIN-SUFFIX,ergediandian.com
-#==青空次元==
-DOMAIN-SUFFIX,sorani.net
-DOMAIN-SUFFIX,sorani.cc
 #==低调影视模块==
 DOMAIN-SUFFIX,ddys.app
 #==猫源模块二小源==
