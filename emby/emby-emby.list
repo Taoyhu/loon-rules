@@ -1,4 +1,4 @@
-# emby / policy=emby  (35 rules)
+# emby / policy=emby  (36 rules)
 # Source: migrated from lxy-fixed.lcf [Rule] on 2026-11-21
 
 #有趣灵魂
@@ -53,6 +53,7 @@ DOMAIN,tv.wenjian.de
 DOMAIN,test.28.al
 #银河列车
 DOMAIN,ciallo.party
+DOMAIN,embyplayer.top
 DOMAIN,yuanshen.help
 #HG
 DOMAIN,111660.xyz
