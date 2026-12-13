@@ -1,4 +1,4 @@
-# emby / policy=emby  (36 rules)
+# emby / policy=emby  (38 rules)
 # Source: migrated from lxy-fixed.lcf [Rule] on 2026-11-21
 
 #有趣灵魂
@@ -63,3 +63,8 @@ DOMAIN,111848.xyz
 DOMAIN,m.wenjian.de
 #电报服
 DOMAIN,cf.imetyou.top
+
+# ↓↓↓ 2026-12-13 由 emby-node.list 并入（原策略：节点选择）↓↓↓
+DOMAIN,ca.montahd.com
+#欧乐影视
+DOMAIN-SUFFIX,olelive.com
