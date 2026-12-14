@@ -1,4 +1,4 @@
-# modules / policy=emby  (92 rules)
+# modules / policy=emby  (100 rules)
 # Source: migrated from lxy-fixed.lcf [Rule] on 2026-11-21
 
 #==爱动漫模块==
@@ -130,3 +130,11 @@ DOMAIN-SUFFIX,emmmm.eu.org
 #==x豆视频模块（Scrolller 接口/封面/播放）==
 DOMAIN-SUFFIX,scrolller.com
 DOMAIN-SUFFIX,xido.foo
+DOMAIN-SUFFIX,czzyplay.com
+DOMAIN-KEYWORD,modujx
+DOMAIN-SUFFIX,feifei-play.com
+DOMAIN-KEYWORD,fengbao
+DOMAIN-SUFFIX,qqqrst.com
+DOMAIN-SUFFIX,ppqrrs.com
+DOMAIN-SUFFIX,dibgrt.com
+DOMAIN-SUFFIX,bfllvip.com
