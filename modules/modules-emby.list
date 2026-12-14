@@ -1,4 +1,4 @@
-# modules / policy=emby  (114 rules)
+# modules / policy=emby  (115 rules)
 # Source: migrated from lxy-fixed.lcf [Rule] on 2026-11-21
 
 #==爱动漫模块==
@@ -131,6 +131,7 @@ DOMAIN-SUFFIX,7sefun.top
 DOMAIN-SUFFIX,agedm.io
 DOMAIN-SUFFIX,wuzhoupai.com
 DOMAIN-SUFFIX,dmbus.cc
+DOMAIN-SUFFIX,dm84.top
 DOMAIN-SUFFIX,hhplayer.com
 DOMAIN-SUFFIX,lmm21.com
 DOMAIN-SUFFIX,lmm85.com
