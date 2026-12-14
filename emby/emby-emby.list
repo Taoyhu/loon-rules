@@ -1,4 +1,4 @@
-# emby / policy=emby  (38 rules)
+# emby / policy=emby  (39 rules)
 # Source: migrated from lxy-fixed.lcf [Rule] on 2026-11-21
 
 #有趣灵魂
@@ -68,3 +68,5 @@ DOMAIN,cf.imetyou.top
 DOMAIN,ca.montahd.com
 #欧乐影视
 DOMAIN-SUFFIX,olelive.com
+#NONmini服
+DOMAIN,emby.nonx.eu.cc
