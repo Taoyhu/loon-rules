@@ -1,4 +1,4 @@
-# modules / policy=DIRECT  (101 rules)
+# modules / policy=DIRECT  (102 rules)
 # Source: migrated from lxy-fixed.lcf [Rule] on 2026-11-21
 
 DOMAIN-SUFFIX,douban.com
@@ -154,3 +154,4 @@ DOMAIN-SUFFIX,feishucdn.com
 DOMAIN-SUFFIX,cmvideo.cn
 DOMAIN-KEYWORD,lzcdn
 DOMAIN-KEYWORD,lzv
+DOMAIN-SUFFIX,moedot.net
