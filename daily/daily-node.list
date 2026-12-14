@@ -1,4 +1,4 @@
-# daily / policy=节点选择  (11 rules)
+# daily / policy=节点选择  (14 rules)
 # Source: migrated from lxy-fixed.lcf [Rule] on 2026-11-21
 
 # 微信直连（前置，避免被域名规则抢先分流）
@@ -15,3 +15,7 @@ DOMAIN-KEYWORD,comic18
 #癫影
 DOMAIN,m.dian115.com
 DOMAIN-SUFFIX,ifeng.com
+# Muse
+DOMAIN-SUFFIX,muse.ai
+DOMAIN-SUFFIX,meta.ai
+DOMAIN-SUFFIX,ai.meta.com
