@@ -1,11 +1,10 @@
-# modules / policy=emby  (93 rules)
+# modules / policy=emby  (92 rules)
 # Source: migrated from lxy-fixed.lcf [Rule] on 2026-11-21
 
 #==爱动漫模块==
 #==Anime1模块==
 DOMAIN-SUFFIX,anime1.me
 DOMAIN-SUFFIX,cyfz.org
-DOMAIN-SUFFIX,jisuzyv.com
 DOMAIN-SUFFIX,yzzy33-play.com
 
 # ↓↓↓ 2026-12-13 由 modules-node.list 并入（原策略：节点选择）↓↓↓
