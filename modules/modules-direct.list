@@ -1,4 +1,4 @@
-# modules / policy=DIRECT  (131 rules)
+# modules / policy=DIRECT  (135 rules)
 # Source: migrated from lxy-fixed.lcf [Rule] on 2026-11-21
 
 DOMAIN-SUFFIX,douban.com
@@ -184,3 +184,7 @@ DOMAIN-SUFFIX,aliyuncs.com
 DOMAIN-SUFFIX,zhaopin.cn
 DOMAIN-SUFFIX,yximgs.com
 DOMAIN-SUFFIX,jisuzyv.com
+DOMAIN-SUFFIX,acgfta.com
+DOMAIN-SUFFIX,zzmplus.com
+DOMAIN-SUFFIX,acgpost.com
+DOMAIN-KEYWORD,yzzy
