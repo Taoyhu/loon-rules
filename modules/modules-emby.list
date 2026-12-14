@@ -1,4 +1,4 @@
-# modules / policy=emby  (110 rules)
+# modules / policy=emby  (114 rules)
 # Source: migrated from lxy-fixed.lcf [Rule] on 2026-11-21
 
 #==爱动漫模块==
@@ -146,6 +146,10 @@ DOMAIN-SUFFIX,xfvod.pro
 DOMAIN-SUFFIX,xfmanga.top
 DOMAIN-SUFFIX,playxf.top
 DOMAIN-SUFFIX,moedot.net
+DOMAIN-SUFFIX,animoe.org
+DOMAIN-SUFFIX,capcut.com
+DOMAIN-KEYWORD,tiktokcdn
+DOMAIN,m-v16.akamaized.net
 #==x豆视频模块（Scrolller 接口/封面/播放）==
 DOMAIN-SUFFIX,scrolller.com
 DOMAIN-SUFFIX,xido.foo
