@@ -1,4 +1,4 @@
-# emby / policy=DIRECT  (37 rules)
+# emby / policy=DIRECT  (39 rules)
 # Source: migrated from lxy-fixed.lcf [Rule] on 2026-11-21
 
 #略略略
@@ -57,3 +57,6 @@ DOMAIN-SUFFIX,nangua.de
 #ok
 DOMAIN,link00.okemby.org
 DOMAIN,link01.okemby.org
+#NONmini服
+DOMAIN,hk.nonx.eu.cc
+DOMAIN,hk6.nonx.eu.cc
