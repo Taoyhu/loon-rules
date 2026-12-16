@@ -1,4 +1,4 @@
-# emby / policy=emby  (39 rules)
+# emby / policy=emby  (40 rules)
 # Source: migrated from lxy-fixed.lcf [Rule] on 2026-11-21
 
 #有趣灵魂
@@ -70,3 +70,5 @@ DOMAIN,ca.montahd.com
 DOMAIN-SUFFIX,olelive.com
 #NONmini服
 DOMAIN,emby.nonx.eu.cc
+#ok
+DOMAIN,link00.okemby.org

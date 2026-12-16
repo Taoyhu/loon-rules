@@ -1,4 +1,4 @@
-# emby / policy=DIRECT  (39 rules)
+# emby / policy=DIRECT  (38 rules)
 # Source: migrated from lxy-fixed.lcf [Rule] on 2026-11-21
 
 #略略略
@@ -55,7 +55,6 @@ DOMAIN,yyue.lyezi.cc
 #南瓜音乐
 DOMAIN-SUFFIX,nangua.de
 #ok
-DOMAIN,link00.okemby.org
 DOMAIN,link01.okemby.org
 #NONmini服
 DOMAIN,hk.nonx.eu.cc
