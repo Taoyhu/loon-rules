@@ -1,4 +1,4 @@
-# modules / policy=emby  (100 rules)
+# modules / policy=emby  (96 rules)
 # Source: migrated from lxy-fixed.lcf [Rule] on 2026-11-21
 
 #==爱动漫模块==
@@ -12,8 +12,6 @@ DOMAIN,douban-bridge.baran.wang
 #==尤物百科==
 DOMAIN,big.zkdmig.com
 #==黄果模块,聚合短剧模块==
-DOMAIN-SUFFIX,huangguo.video
-DOMAIN-SUFFIX,huangguoai.com
 DOMAIN-SUFFIX,rlhjeyuvw.cc
 DOMAIN-SUFFIX,bmikbxhi.cc
 DOMAIN-SUFFIX,hzjvlo.cn

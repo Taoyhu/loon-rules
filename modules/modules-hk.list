@@ -1,4 +1,7 @@
-# modules / policy=香港节点  (1 rules)
+# modules / policy=香港节点  (3 rules)
 # Source: migrated from lxy-fixed.lcf [Rule] on 2026-11-21
 
 DOMAIN-SUFFIX,hanimeone.me
+#==黄果短剧==
+DOMAIN-SUFFIX,huangguoai.com
+DOMAIN-SUFFIX,huangguo.video
