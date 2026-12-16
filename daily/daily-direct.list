@@ -1,4 +1,4 @@
-# daily / policy=DIRECT  (235 rules)
+# daily / policy=DIRECT  (237 rules)
 # Source: migrated from lxy-fixed.lcf [Rule] on 2026-11-21
 
 DOMAIN,quanpan.xyz
@@ -128,7 +128,7 @@ DOMAIN-KEYWORD,livehw
 DOMAIN-KEYWORD,livebd
 DOMAIN-KEYWORD,livews
 DOMAIN-KEYWORD,kunlun
-# === 国内AI直连（2026-12-12 并入 MetaCubeX geosite category-ai-cn 全量转换；deepseek.com/doubao.com 已在上方国内AI小节）===
+# === 国内AI直连（2026-12-17 并入 MetaCubeX geosite category-ai-cn 全量转换；deepseek.com/doubao.com 已在上方国内AI小节）===
 DOMAIN,cueme-api.quark.cn
 DOMAIN,ai.zhaomi.cn
 DOMAIN-SUFFIX,xiaohuanxiong.com
@@ -148,6 +148,7 @@ DOMAIN-SUFFIX,happyshrimp.cn
 DOMAIN-SUFFIX,sleeplesshorizon.cn
 DOMAIN-SUFFIX,dumate.cn
 DOMAIN-SUFFIX,miaoda.cn
+DOMAIN-SUFFIX,appmiaoda.com
 DOMAIN-SUFFIX,api-building.fun
 DOMAIN-SUFFIX,mcpworld.com
 DOMAIN-SUFFIX,tiangong.cn
@@ -183,6 +184,7 @@ DOMAIN-SUFFIX,faxingbao.com
 DOMAIN-SUFFIX,kechuangai.com
 DOMAIN-SUFFIX,kling-ai.com
 DOMAIN-SUFFIX,klingai.com
+DOMAIN-SUFFIX,tabbit.com
 DOMAIN-SUFFIX,meta.law
 DOMAIN-SUFFIX,metaso.cn
 DOMAIN-SUFFIX,xiezuocat.com
