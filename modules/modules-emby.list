@@ -1,4 +1,4 @@
-# modules / policy=emby  (97 rules)
+# modules / policy=emby  (99 rules)
 # Source: migrated from lxy-fixed.lcf [Rule] on 2026-11-21
 
 #==爱动漫模块==
@@ -76,6 +76,8 @@ DOMAIN-SUFFIX,rou07.com
 DOMAIN-SUFFIX,chigua.com
 # ==missav模块 ==
 #主站
+DOMAIN-SUFFIX,missav.ai
+DOMAIN-SUFFIX,missav.fans
 #高清封面服务
 #剧照/预告片/图片
 DOMAIN-SUFFIX,javtrailers.com

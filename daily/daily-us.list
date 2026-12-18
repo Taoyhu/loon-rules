@@ -1,4 +1,3 @@
-# daily / policy=美国节点  (1 rules)
+# daily / policy=美国节点  (0 rules)
 # Source: migrated from lxy-fixed.lcf [Rule] on 2026-11-21
 
-DOMAIN-SUFFIX,missav.fans

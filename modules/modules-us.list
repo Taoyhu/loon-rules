@@ -1,7 +1,6 @@
-# modules / policy=美国节点  (7 rules)
+# modules / policy=美国节点  (6 rules)
 # Source: migrated from lxy-fixed.lcf [Rule] on 2026-11-21
 
-DOMAIN-SUFFIX,missav.ai
 #==hanime1==
 DOMAIN-SUFFIX,hanime1.me
 DOMAIN-SUFFIX,hembed.com
