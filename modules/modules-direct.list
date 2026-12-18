@@ -1,4 +1,4 @@
-# modules / policy=DIRECT  (135 rules)
+# modules / policy=DIRECT  (137 rules)
 # Source: migrated from lxy-fixed.lcf [Rule] on 2026-11-21
 
 DOMAIN-SUFFIX,douban.com
@@ -193,3 +193,5 @@ DOMAIN-SUFFIX,emmmm.eu.org
 DOMAIN,api.500403.xyz
 DOMAIN,eo.api.anich.sends.eu.org.cdn.cloudflare.net
 DOMAIN-SUFFIX,kwai.net
+DOMAIN-KEYWORD,ffzy-play
+DOMAIN-KEYWORD,lz-cdn
