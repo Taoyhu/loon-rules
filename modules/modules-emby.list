@@ -1,4 +1,4 @@
-# modules / policy=emby  (97 rules)
+# modules / policy=emby  (110 rules)
 # Source: migrated from lxy-fixed.lcf [Rule] on 2026-11-21
 
 #==爱动漫模块==
@@ -158,3 +158,6 @@ DOMAIN-SUFFIX,m3u8.in
 #==粉蛇模块==
 DOMAIN-SUFFIX,pinksnake.cc
 DOMAIN-SUFFIX,iuqwkjawkdq.com
+#==黄果短剧==
+DOMAIN-SUFFIX,huangguoai.com
+DOMAIN-SUFFIX,huangguo.video
