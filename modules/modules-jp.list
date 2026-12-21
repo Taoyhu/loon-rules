@@ -1,4 +1,4 @@
-# modules / policy=日本节点  (6 rules)
+# modules / policy=日本节点  (8 rules)
 # Source: migrated from lxy-fixed.lcf [Rule] on 2026-11-21
 
 #封面拼接（jp代理）
@@ -11,3 +11,6 @@ DOMAIN-SUFFIX,mrds66.com
 DOMAIN,dawn-butterfly-5255.taoyhu-3ef.workers.dev
 #==EPorner模块==
 DOMAIN-KEYWORD,eporner
+#==黄果短剧==
+DOMAIN-SUFFIX,huangguoai.com
+DOMAIN-SUFFIX,huangguo.video
