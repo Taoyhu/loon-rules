@@ -1,4 +1,4 @@
-# modules / policy=emby  (116 rules)
+# modules / policy=emby  (117 rules)
 # Source: migrated from lxy-fixed.lcf [Rule] on 2026-11-21
 
 #==爱动漫模块==
@@ -166,3 +166,4 @@ DOMAIN,bf.qugt.com
 DOMAIN,xjzym3u-api.cdn-xj.cc
 DOMAIN,c10.hs100.top
 DOMAIN,xyzym3u8.com
+DOMAIN,szjhqakmq.com
