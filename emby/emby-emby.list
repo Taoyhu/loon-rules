@@ -1,4 +1,4 @@
-# emby / policy=emby  (40 rules)
+# emby / policy=emby  (39 rules)
 # Source: migrated from lxy-fixed.lcf [Rule] on 2026-11-21
 
 #有趣灵魂
@@ -14,8 +14,6 @@ DOMAIN,emby.di0.uk
 #茶百道
 DOMAIN,emby.teawaya.com
 DOMAIN,emby.chapanda.site
-#予初
-DOMAIN,13.yusen.cyou
 #星影
 DOMAIN,xying1314.xyz
 #nayo
