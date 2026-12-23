@@ -1,4 +1,4 @@
-# daily / policy=DIRECT  (246 rules)
+# daily / policy=DIRECT  (247 rules)
 # Source: migrated from lxy-fixed.lcf [Rule] on 2026-11-21
 
 DOMAIN,quanpan.xyz
@@ -15,6 +15,7 @@ DOMAIN,www.zzztool.com
 DOMAIN,fd.876532.xyz
 #飞喵机场订阅
 DOMAIN-SUFFIX,kuaikuaimao.top
+DOMAIN-SUFFIX,feimiaoyun.xyz
 #绿叶机场订阅
 DOMAIN-KEYWORD,linkcube
 #弹幕-乔蒂深
