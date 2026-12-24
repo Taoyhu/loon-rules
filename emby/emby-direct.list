@@ -1,4 +1,4 @@
-# emby / policy=DIRECT  (36 rules)
+# emby / policy=DIRECT  (37 rules)
 # Source: migrated from lxy-fixed.lcf [Rule] on 2026-11-21
 
 #略略略
@@ -54,3 +54,5 @@ DOMAIN,hk.nonx.eu.cc
 DOMAIN,hk6.nonx.eu.cc
 #予初
 DOMAIN,yuchu.tv
+#光影
+DOMAIN,cdn.aurx.top
