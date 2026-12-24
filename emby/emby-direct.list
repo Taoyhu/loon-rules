@@ -1,4 +1,4 @@
-# emby / policy=DIRECT  (37 rules)
+# emby / policy=DIRECT  (38 rules)
 # Source: migrated from lxy-fixed.lcf [Rule] on 2026-11-21
 
 #略略略
@@ -40,6 +40,7 @@ DOMAIN,1.cdn.wenjian.de
 DOMAIN,2.cdn.wenjian.de
 DOMAIN,3.cdn.wenjian.de
 DOMAIN-SUFFIX,cdn.wenjian.de
+DOMAIN,ali.fovlb.cn
 #这只猫
 DOMAIN,eb.zzm.li
 DOMAIN,vipdc.covh.eu.org

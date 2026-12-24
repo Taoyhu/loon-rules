@@ -1,4 +1,4 @@
-# emby / policy=emby  (35 rules)
+# emby / policy=emby  (38 rules)
 # Source: migrated from lxy-fixed.lcf [Rule] on 2026-11-21
 
 #Levilde（禁cn jp）
@@ -62,3 +62,8 @@ DOMAIN,emby.aurx.top
 DOMAIN,mygo.agagag.eu.org
 DOMAIN,mygo2.agagag.eu.org
 DOMAIN,mygo3.agagag.eu.org
+#稳健公益服
+DOMAIN,m.wenjian.de
+#稳健弹幕
+DOMAIN,dandan.wenjian.de
+DOMAIN,1danmu.wenjian.de
