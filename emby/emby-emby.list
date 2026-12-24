@@ -1,4 +1,4 @@
-# emby / policy=emby  (38 rules)
+# emby / policy=emby  (35 rules)
 # Source: migrated from lxy-fixed.lcf [Rule] on 2026-11-21
 
 #Levilde（禁cn jp）
@@ -41,10 +41,6 @@ DOMAIN,test.28.al
 DOMAIN,ciallo.party
 DOMAIN,embyplayer.top
 DOMAIN,yuanshen.help
-#HG
-DOMAIN,111660.xyz
-DOMAIN,hgemby.qzz.io
-DOMAIN,111848.xyz
 #电报服
 DOMAIN,cf.imetyou.top
 
