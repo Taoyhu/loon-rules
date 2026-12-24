@@ -1,6 +1,7 @@
 # emby / policy=美国节点  (2 rules)
 # Source: migrated from lxy-fixed.lcf [Rule] on 2026-11-21
 
+#未知IP（历史遗留）
 IP-CIDR,216.144.234.247/32,no-resolve
 #monta服
 DOMAIN,us.montahd.com
