@@ -1,19 +1,8 @@
-# emby / policy=emby  (40 rules)
+# emby / policy=emby  (31 rules)
 # Source: migrated from lxy-fixed.lcf [Rule] on 2026-11-21
 
-#有趣灵魂
-DOMAIN,emby.9527.new.tg
-#盒马
-DOMAIN,media.freshippo.uno
 #Levilde（禁cn jp）
 DOMAIN,emby.levilde.bond
-#茶包
-DOMAIN,tbagemby.tbag.dpdns.org
-#帝服
-DOMAIN,emby.di0.uk
-#茶百道
-DOMAIN,emby.teawaya.com
-DOMAIN,emby.chapanda.site
 #星影
 DOMAIN,xying1314.xyz
 #nayo
@@ -43,8 +32,6 @@ DOMAIN,emby.sl.al
 DOMAIN,watch.vegatela.com
 #飞跃彩虹
 DOMAIN,fych.feiyue.lol
-#影迹
-DOMAIN,cf.aixj.de
 #稳健115
 DOMAIN,tv.wenjian.de
 #起点站
@@ -57,15 +44,11 @@ DOMAIN,yuanshen.help
 DOMAIN,111660.xyz
 DOMAIN,hgemby.qzz.io
 DOMAIN,111848.xyz
-#稳健公益服
-DOMAIN,m.wenjian.de
 #电报服
 DOMAIN,cf.imetyou.top
 
 # ↓↓↓ 2026-12-13 由 emby-node.list 并入（原策略：节点选择）↓↓↓
 DOMAIN,ca.montahd.com
-#欧乐影视
-DOMAIN-SUFFIX,olelive.com
 #NONmini服
 DOMAIN,emby.nonx.eu.cc
 #ok

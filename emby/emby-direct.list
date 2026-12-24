@@ -1,12 +1,8 @@
-# emby / policy=DIRECT  (40 rules)
+# emby / policy=DIRECT  (36 rules)
 # Source: migrated from lxy-fixed.lcf [Rule] on 2026-11-21
 
 #略略略
 DOMAIN-SUFFIX,5671234.xyz
-#Aetrix
-DOMAIN,cdn.aetrix.love
-#随影
-DOMAIN,suiying.qutama.de
 #宸澄
 DOMAIN,embycc.wybcs.work
 DOMAIN,aaa.yusen6.ccwu.cc
@@ -25,14 +21,10 @@ DOMAIN,fe.taotu.ink
 #乔蒂深115
 DOMAIN,cdn.278612356.xyz
 IP-CIDR,103.118.245.1/32,no-resolve
-#aytplus
-DOMAIN,gy.aytplus.top
 #结束
 DOMAIN,genshin.biliblili.uk
 DOMAIN,l5okyats-2lruf01f.biliblili.uk
 DOMAIN,bilibiliv6.43992026.xyz
-#EOOS
-DOMAIN,www.eoos.top
 #二刺螈
 DOMAIN,media.nijigem.by
 DOMAIN,ru-e.cdn.bgp.yt
