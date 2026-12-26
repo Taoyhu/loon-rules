@@ -1,4 +1,4 @@
-# modules / policy=DIRECT  (177 rules)
+# modules / policy=DIRECT  (180 rules)
 # Source: migrated from lxy-fixed.lcf [Rule] on 2026-11-21
 
 DOMAIN-SUFFIX,douban.com
@@ -238,3 +238,8 @@ DOMAIN-KEYWORD,7bbffvip
 DOMAIN-SUFFIX,bf8bf.com
 DOMAIN-SUFFIX,b8bf.com
 DOMAIN-KEYWORD,bvvv
+
+#==SubHD字幕模块==
+DOMAIN-SUFFIX,subhd.tv
+DOMAIN-SUFFIX,subhd.one
+DOMAIN-SUFFIX,subhd.me
