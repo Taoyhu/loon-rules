@@ -1,4 +1,4 @@
-# modules / policy=DIRECT  (140 rules)
+# modules / policy=DIRECT  (177 rules)
 # Source: migrated from lxy-fixed.lcf [Rule] on 2026-11-21
 
 DOMAIN-SUFFIX,douban.com
@@ -203,3 +203,38 @@ DOMAIN-KEYWORD,dowlz
 DOMAIN-KEYWORD,lzdow
 DOMAIN-KEYWORD,lzidw
 DOMAIN-KEYWORD,lfthirtytwo
+
+#==蛋蛋鸭模块（源站/海报/播放全直连；LZ/YZ关键词已在上方Kazumi段）==
+# 源站（含发布页）
+DOMAIN-SUFFIX,kankanya.pro
+DOMAIN-SUFFIX,dandanya.pro
+DOMAIN-SUFFIX,dandanya.fun
+DOMAIN-SUFFIX,dandanya.me
+DOMAIN-SUFFIX,dandanya.vip
+# 海报
+DOMAIN-SUFFIX,doubanic.com
+# 自营线
+DOMAIN-SUFFIX,zshtys888.com
+DOMAIN-SUFFIX,cmecloud.cn
+DOMAIN-SUFFIX,toutiaovod.com
+DOMAIN-SUFFIX,titok-inc.com
+DOMAIN,snsvideo.hk.wechat.com
+# FF有广
+DOMAIN-KEYWORD,ffzy
+DOMAIN-KEYWORD,feifei-play
+DOMAIN-KEYWORD,feifei-video
+# YZ有广（yzzy已在上方）
+DOMAIN-KEYWORD,-playback.com
+# BF有广
+DOMAIN-KEYWORD,fengbao
+DOMAIN-KEYWORD,baofeng
+DOMAIN-KEYWORD,bfzycdn
+DOMAIN-KEYWORD,rrcdnbf
+DOMAIN-KEYWORD,ddbbffcdn
+DOMAIN-KEYWORD,bfllvip
+DOMAIN-KEYWORD,bfbfvip
+DOMAIN-KEYWORD,bfengbf
+DOMAIN-KEYWORD,7bbffvip
+DOMAIN-SUFFIX,bf8bf.com
+DOMAIN-SUFFIX,b8bf.com
+DOMAIN-KEYWORD,bvvv
