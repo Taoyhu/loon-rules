@@ -1,8 +1,6 @@
 # emby / policy=emby  (35 rules)
 # Source: migrated from lxy-fixed.lcf [Rule] on 2026-11-21
 
-#Levilde（禁cn jp）
-DOMAIN,emby.levilde.bond
 #星影
 DOMAIN,xying1314.xyz
 #nayo
