@@ -1,4 +1,4 @@
-# modules / policy=emby  (114 rules)
+# modules / policy=emby  (119 rules)
 # Source: migrated from lxy-fixed.lcf [Rule] on 2026-11-21
 
 #==爱动漫模块==
@@ -166,3 +166,10 @@ DOMAIN,szjhqakmq.com
 
 #==porn吃瓜网模块==
 DOMAIN-SUFFIX,porncgw.com
+
+#==NO视频模块==
+DOMAIN-SUFFIX,novipnoad.ca
+DOMAIN-SUFFIX,novipnoad.com
+DOMAIN-SUFFIX,novipnoad.net
+DOMAIN-SUFFIX,novipnoad.cc
+DOMAIN-SUFFIX,novipnoad.xyz
